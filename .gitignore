@@ -1,0 +1,50 @@
+# Laravel specific
+/vendor/
+/node_modules/
+/public/hot
+/public/storage
+/storage/*.key
+.env
+.env.backup
+.env.production
+.phpunit.result.cache
+Homestead.json
+Homestead.yaml
+npm-debug.log
+yarn-error.log
+
+# Flutter specific
+/build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+/build/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project specific
+/admin/storage/app/public/
+/admin/storage/framework/cache/
+/admin/storage/framework/sessions/
+/admin/storage/framework/testing/
+/admin/storage/framework/views/
+/admin/storage/logs/
+/userapp/build/
+/deliveryapp/build/
+/venderapp/build/
+/webreact/build/
+
+# Temporary files
+*.tmp
+*.temp
